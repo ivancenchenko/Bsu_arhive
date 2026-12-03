@@ -1,170 +1,102 @@
-{
-  "@context": "http://iiif.io/api/presentation/2/context.json",
-  "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/manifest.json",
-  "@type": "sc:Manifest",
-  "label": "Докладная записка В. И. Пичеты об эвакуированных из Польши имуществе и архивах. 1921 год",
-  "description": "Цифровые копии листов 25–30 докладной записки. Транскрипция подготовлена с сохранением редакторских обозначений.",
-  "metadata": [
-    {
-      "label": "Автор",
-      "value": "В. И. Пичета"
-    },
-    {
-      "label": "Дата",
-      "value": "1921 год; 1 марта 1921 г. — датировка в отчёте по IIIF"
-    },
-    {
-      "label": "Архивный шифр по отчёту",
-      "value": "ГАРФ. Ф. Р-5325. Оп. 9. Д. 223. Л. 25–30."
-    }
-  ],
-  "rendering": [
-    {
-      "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/Picheta_1921_03_01.xml",
-      "label": "Транскрипция TEI XML",
-      "format": "application/xml"
-    }
-  ],
-  "sequences": [
-    {
-      "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/sequence/normal",
-      "@type": "sc:Sequence",
-      "label": "Листы 25–30",
-      "viewingDirection": "left-to-right",
-      "canvases": [
-        {
-          "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p25",
-          "@type": "sc:Canvas",
-          "label": "Лист 25",
-          "width": 784,
-          "height": 1280,
-          "images": [
-            {
-              "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/annotation/p25",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "resource": {
-                "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/IMG_20261127_192235_416.jpg",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "width": 784,
-                "height": 1280
-              },
-              "on": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p25"
-            }
-          ]
-        },
-        {
-          "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p26",
-          "@type": "sc:Canvas",
-          "label": "Лист 26",
-          "width": 749,
-          "height": 1280,
-          "images": [
-            {
-              "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/annotation/p26",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "resource": {
-                "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/IMG_20261127_192234_740.jpg",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "width": 749,
-                "height": 1280
-              },
-              "on": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p26"
-            }
-          ]
-        },
-        {
-          "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p27",
-          "@type": "sc:Canvas",
-          "label": "Лист 27",
-          "width": 765,
-          "height": 1279,
-          "images": [
-            {
-              "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/annotation/p27",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "resource": {
-                "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/IMG_20261127_192235_036.jpg",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "width": 765,
-                "height": 1279
-              },
-              "on": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p27"
-            }
-          ]
-        },
-        {
-          "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p28",
-          "@type": "sc:Canvas",
-          "label": "Лист 28",
-          "width": 780,
-          "height": 1279,
-          "images": [
-            {
-              "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/annotation/p28",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "resource": {
-                "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/IMG_20261127_192234_751.jpg",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "width": 780,
-                "height": 1279
-              },
-              "on": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p28"
-            }
-          ]
-        },
-        {
-          "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p29",
-          "@type": "sc:Canvas",
-          "label": "Лист 29",
-          "width": 801,
-          "height": 1280,
-          "images": [
-            {
-              "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/annotation/p29",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "resource": {
-                "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/IMG_20261127_192235_178.jpg",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "width": 801,
-                "height": 1280
-              },
-              "on": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p29"
-            }
-          ]
-        },
-        {
-          "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p30",
-          "@type": "sc:Canvas",
-          "label": "Лист 30",
-          "width": 780,
-          "height": 1280,
-          "images": [
-            {
-              "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/annotation/p30",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "resource": {
-                "@id": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/IMG_20261127_192235_372.jpg",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "width": 780,
-                "height": 1280
-              },
-              "on": "https://vladislavmakarevic495-afk.github.io/Arhive-documents/canvas/p30"
-            }
-          ]
-        }
-      ]
-    }
-  ]
-}
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader xml:id="header">
+		<fileDesc>
+			<titleStmt>
+				<title>Докладная записка В. И. Пичеты об эвакуированных из Польши имуществе и архивах</title>
+				<author>В. И. Пичета</author>
+				<respStmt>
+					<resp>Подготовка учебной транскрипции и TEI разметки</resp>
+					<name xml:id="editor">Составитель учебной работы</name>
+				</respStmt>
+			</titleStmt>
+			<publicationStmt>
+				<p>Учебная электронная публикация. 2026 год. Для выполнения практической работы.</p>
+			</publicationStmt>
+			<notesStmt>
+				<note>Дата 1 марта 1921 года указана в учебном задании. На имеющейся копии уверенно установлен только 1921 год. Идентификатор Picheta_1921_03_01 сохранен по заданию и не доказывает точность датировки.</note>
+			</notesStmt>
+			<sourceDesc>
+				<bibl>В. Пичета. Докладная записка об эвакуированных из Польши имуществе и архивах. 1921 год. Листы 25–30. Рукопись на русском языке. Шесть цифровых копий. Архивный шифр и место хранения не установлены.</bibl>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<projectDesc>
+				<p>Подготовка структурированной электронной транскрипции архивного документа для работы в FairCopy.</p>
+			</projectDesc>
+			<editorialDecl>
+				<p>Содержание, исторические написания и сокращения сохранены по предыдущей транскрипции. Переносы строк внутри абзаца не воспроизводятся. Границы листов обозначены элементами pb.</p>
+				<p>Квадратные скобки сохранены как редакторские знаки: [текст] — восстановление, [текст?] — неуверенное чтение, [неразб.] — неустановленный фрагмент. Непрочитанные слова не заменяются достоверными чтениями.</p>
+				<p>Персоналии отмечены persName, организации — orgName, географические названия — placeName, должности — roleName, понятия — term, упоминания событий — rs с type="event". Дата в основном тексте нормализована только до года.</p>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<creation><date when="1921">1921 год</date> Докладная записка о совещании по вопросу архивов и имущества, эвакуированных из Польши.</creation>
+			<langUsage>
+				<language ident="ru">Русский</language>
+			</langUsage>
+			<particDesc>
+				<listPerson>
+					<person xml:id="picheta">
+						<persName>В. И. Пичета</persName>
+						<note>Автор по учебному заданию. Подпись в транскрипции — В. Пичета.</note>
+					</person>
+					<person xml:id="ioffe">
+						<persName>А. А. Иоффе</persName>
+					</person>
+				</listPerson>
+			</particDesc>
+			<textClass>
+				<keywords>
+					<list>
+						<item>
+							<term>Архивное делоЭвакуация архивовСоветско-польские отношенияВозвращение культурных ценностей</term>
+						</item>
+					</list>
+				</keywords>
+			</textClass>
+		</profileDesc>
+		<revisionDesc>
+			<change when="2026-11-20" who="#editor">Подготовлены метаданные и структурная разметка. Размечены персоналии, организации, места, должности, понятия и события. Сохранены неуверенные чтения.</change>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text-1">
+		<body>
+			<div type="memorandum">
+				<pb n="25"/>
+				<opener>
+					<salute><roleName>Заведующему </roleName><orgName><roleName>Главным Управлением Архивным Делом</roleName></orgName>.</salute>
+				</opener>
+				<head>Докладная записка.</head>
+				<p><roleName>Заместитель Заведующего </roleName><orgName><roleName>Главным Управлением [А]рхивным Делом</roleName></orgName> т. <persName ref="#person_001">Адоратский</persName> поручил мне [бы]ть <roleName>представителем </roleName><orgName><roleName>Главного Управления</roleName></orgName> [на] <rs type="event">совещании</rs>, организованном <orgName>"Экономически-Правовым Отделом" Народного Комиссариата [п]о Иностранным Делам</orgName> по вопросу об эвакуированном из <placeName>Польши</placeName> имуществе и <term>архивах</term>, происходившем в помещении "<orgName>Управления по делам эвакуированного из Польши имущества и архивов</orgName>" (<placeName>Малая Никитская, 18</placeName>). Назначенное <rs type="event">совещание</rs> состоялось, хотя количество присутствовавших представителей было минимальное. Кроме <roleName>представителя </roleName><orgName><roleName>Глав-Архива</roleName></orgName> на <rs type="event">совещание</rs> явилась <roleName>представительница </roleName><orgName><roleName>Главпрофобра</roleName></orgName>. Представители других заинтересованных учреждений почему-то не сочли нужным [я]виться. <roleName>Председателем <rs type="event">собрания</rs></roleName> и <roleName>представителем </roleName><orgName><roleName>Народного Комиссариата Иностр. [Д]ел</roleName></orgName> был т. <persName ref="#person_002">Бродский</persName>.</p>
+				<p>После состоявшегося обмена мнений было [ре]шено считать <rs type="event">совещание</rs> состоявшимся и [п]риступить к обсуждению всех текущих вопросов. Я счел нужным настаивать на признании <rs type="event">заседания</rs> состоявшимся, так как крайне [бы]ло важно выяснить те задания, которые, по [мы]сли "<orgName>Управления по делам Эвакуированного из Польши Имущества и Архивов</orgName>", должен был выполнить <orgName>Главархив</orgName>. Я заранее заявил, что все наши решения могут носить факультативный характер, так как для принятия окончательных решений необходимо осведомить [о] состоявшемся <rs type="event">совещании</rs> т. <roleName>Заведующего</roleName> и получить от последнего соответствующие инструкции и полномочия. <roleName>Представительница </roleName><orgName><roleName>Главпрофобра</roleName></orgName> присоединилась к моему предложению. Затем т. <persName ref="#person_002">Бродский</persName> высказал <pb n="26"/> [с]омнение в целесообразности созыва всех заинтересованных сторон на совместное <rs type="event">совещание</rs>, [сч]итая более продуктивными <rs type="event">совещания</rs> с представителями каждого учреждения в отдельности. [Я] позволил себе не согласиться с мнением т. <persName ref="#person_002">Бродского</persName> и настаивал на обязательности пленарных <rs type="event">совещаний</rs> ввиду возможности [ра]зногласий по ряду вопросов, разрешение которых может пойти успешнее в присутствии представителей и других учреждений. <roleName>Представительница </roleName><orgName><roleName>Главпрофобра</roleName></orgName> и т. <persName ref="#person_002">Бродский</persName> согласились с моей точкой зрения.</p>
+				<p>После выяснения только-что затронутых вопросов т. <persName ref="#person_002">Бродский</persName> произнес программную речь, которая вызвала с моей стороны [де]тальные возражения, так как я не мог согласиться с рядом положений, выдвинутых т. <persName ref="#person_002">Бродским</persName>. Последним было указано, что, [в]виду возможности заключения в ближайшее время мира с <placeName>Польшей</placeName> и приезда в <placeName>Москву</placeName> <orgName>Согласительной Комиссии</orgName>, необходимо [с]обрать все материалы для успешной работы последней. Поэтому т. <persName ref="#person_002">Бродский</persName> предложил [п]росить <orgName>Главное Управление Архивным [Де]лом</orgName> в кратчайший срок собрать и представить в Управление следующие сведения: [1)] о вывезенных из <placeName>Польши</placeName> <term>архивах</term>, 2) об <term>архивах</term> центральных учреждений, поскольку в них [и]дет речь о <placeName>Польше</placeName>. Т. <persName ref="#person_002">Бродский</persName> подчеркнул [о]собенно необходимость сведений последнего характера, так как эти <term>архивы</term>, может быть, придется выдать полякам. Во время своей [ре]чи т. <persName ref="#person_002">Бродский</persName> все время подчеркивал, [ч]то он стоит на Советской платформе и [за]щищает интересы <placeName>Р.С.Ф.С.Р.</placeName> Я вынес [и]ное впечатление и увидел в т. <persName ref="#person_002">Бродском</persName> [од]ностороннего защитника польских интересов.</p>
+				<p>[Я] счел нужным сделать детальные возражения на речь т. <persName ref="#person_002">Бродского</persName>. Я указал, что <orgName>[Гл]авное Управление Архивным [Делом]</orgName> должно [по]дготовить для <orgName>согласительной комиссии</orgName> соответствующие материалы, но деятельность <pb n="27"/> <orgName>[Г]лавархива</orgName> может отправляться от определенного юридического основания, одинаково обязательного для обеих сторон. В виду того, что [мы] не знаем окончательного решения вопроса об <term>архивах</term>, <orgName>Глав-архив</orgName> обязан опираться [на] статью 16-ю <term>прелеминарного мирного договора</term>, подписанного в <placeName>Риге</placeName>. Вышепоименованная статья совершенно определенно говорит о выдаче <term>архивов</term>, вывезенных из <placeName>Польши</placeName>. Поэтому и деятельность <orgName>[Г]лав-Архива</orgName> должна заключаться только в выяснении того, какие <term>архивы</term>, когда и при каких условиях были вывезены из <placeName>Польши</placeName>, не давая этому политическому понятию расширительного толкования. Предложения т. <persName ref="#person_002">Бродского</persName> пока не имеют за собою решительно никакого юридического основания, с чем согласился и сам автор предложения. Помимо этого, [са]мое выполнение пожелания т. <persName ref="#person_002">Бродского</persName>, [ма]ло знакомого с <term>архивной техникой</term>, встретит множество непреодолимых препятствий.</p>
+				<p>Т. <persName ref="#person_002">Бродский</persName> подчеркивал, что <placeName>Р.С.Ф.С.Р.</placeName> вследствие своего тяжелого экономического состояния и логи[кой?] вещей будет вынуждено выдать все документы. Не отрицая в принципе возможность и этого, хотя такое требование противоречило бы § 16 Рижского договора и с таким расширительным толкованием едва ли согласился бы <persName ref="#ioffe">А.А. Иоффе</persName>, я все-таки настаивал [на] том, что пока не имеется юридического формального основания у <rs type="event">совещания</rs> для того, чтобы поручить <orgName>Главархиву</orgName> собирание такого рода сведений. Т. <persName ref="#person_002">Бродский</persName> настойчиво и [у]порно несколько раз возвращался к тому же вопросу. Я стоял на высказанной точке [зр]ения. В конце концов <rs type="event">совещание</rs> признало необходимость собирания сведений об <term>архивах</term>, вывезенных из <placeName>Польши</placeName>, к которой я отнюдь не отношу <placeName>Вел. Княж. Литовского</placeName>, связанного [с] <placeName>Польшей</placeName> унитарными отношениями.</p>
+				<p>Мой образ действий исключительно имел в виду интересы <placeName>Р.С.Ф.С.Р.</placeName> Я не считал возможным соглашаться без оговорок с предложением т. <pb n="28"/> <persName ref="#person_002">Бродского</persName>, хотя некоторые расширительные требования и были выдвинуты в <placeName>Риге</placeName> польским представителем, юридическая неосновательность которых совершенно очевидна.</p>
+				<p>Далее т. <persName ref="#person_002">Бродский</persName> предложил к рассмотрению <term>циркуляр</term>, текст которого при сем прилагаю. Т. <persName ref="#person_002">Бродский</persName> предлагал его проредактировать и утвердить. Я согласился с первым предложением т. <persName ref="#person_002">Бродского</persName>, но считал, что утверждение <term>циркуляра</term> может иметь место только после рассмотрения последнего в <orgName>Коллегии Главархива</orgName>. Кроме того, самая рассылка <term>циркуляра</term> должна быть произведена самими заинтересованными учреждениями, а не Управлением от себя. С выдвинутыми мною положениями т. <persName ref="#person_002">Бродский</persName> и <roleName>представительница </roleName><orgName><roleName>Главпрофобра</roleName></orgName> согласились. Затем я предложил переслать <term>циркуляр</term> на заключение ведомств, неприславших своих представителей, и это предложение было принято.</p>
+				<p>По поводу отдельных статей проекта <term>циркуляра</term> мною были сделаны следующие замечания:</p>
+				<p>По поводу статьи первой: Я предложил выкинуть примечание, как не имеющее за собою никакого юридического основания и чрезмерно широко определяющее размеры территории <placeName>Польши</placeName>. Т. <persName ref="#person_002">Бродский</persName> в оправдание примечания приводил доводы не юридического, а практического характера. По его словам, нельзя ограничивать территорию <placeName>Польши</placeName> только <placeName>Привислянским краем</placeName>, так как некоторые действующие в <placeName>Польше</placeName> учреждения входили в территорию округов, выходивших за пределы собственно <placeName>Польши</placeName>, а потому необходимо выяснить и состояние <term>архивов</term> округов, поскольку центрами последних были <placeName type="region">Виленская</placeName> и <placeName type="region">Гродненская</placeName> губернии. Я указал на то, что границы <placeName>Польши</placeName> и <placeName>Литвы</placeName> еще не установлены и, может быть, часть <placeName type="region">Виленск[ой]</placeName>, <placeName type="region">Гродненской</placeName> губ. отойдет к <placeName>Литве</placeName>, и потому еще рано фиксировать границы <placeName>Польши</placeName>. Кроме того, [я] заметил т. <persName ref="#person_002">Бродскому</persName>, что <term>архивы</term> почтово-телеграфных учреждений, поскольку последни- <pb n="29"/> [е сохранились?], имеются при каждой конторе, а почтово-телеграфный округ имеет исключительно административное значение, распоряжения которого [с]охраняются в <term>архиве</term> любой почтово-телеграфной конторы. Ссылка т. <persName ref="#person_002">Бродского</persName> на [о]круга "Казенных Палат" вызвала с моей [с]тороны реплику, что я таких округов не [з]наю, ибо в действительности последние никогда [н]е существовали. С моим предложением <rs type="event">[с]обрание</rs> согласилось. Допуская, что некоторые <term>архивы</term> нужны для текущей административной работы, я согласился принципиально вставить новую статью под рубрикой [неразб.]: "Собрать сведения об <term>архивах</term>, эвакуированных [из] <placeName type="region">Виленской</placeName> и <placeName type="region">Гродненской</placeName> губерний", хотя [сч]итаю теперь эту статью абсолютно [не]нужной и расширяющей точный смысл <term>[Риж]ского мирного договора</term>.</p>
+				<p>По поводу третьей и четвертой статьи.</p>
+				<p>[Я] считал необходимым изменение текста [ре]дакции вставкой после слов "а также [ча]стными лицами" следующего предложения: [зачеркнуто: находящимися; над строкой неразб.] в ведение <placeName>Р.С.Ф.С.Р.</placeName> Такое [до]бавление я предложил и к статье четвертой. <rs type="event">Совещание</rs> согласилось с моим [пре]дложением. Я указывал при разборе проекта <term>циркуляра</term>, что эти статьи требуют [и]ной редакции. В <term>циркуляре</term> речь [может?] идти только об имуществе, вывезенном [из] <placeName>Польши</placeName> <term>государственной властью</term>, но [и]мущество, купленное индивидуальными или <term>[ю]ридическими лицами</term>, никоим образом [н]е подлежит никакой выдаче, и сведений [о] нем не следует собирать. Того же [м]нения я держался и относительно статьи [п]ятой. Нельзя рассматривать всякое польское имущество, всякую книгу, всякий <term>[ар]хивный документ</term> как материал, подлежащий выдаче, раз эти ценности, предметы [п]опали в частное или государственное [по]льзование благодаря действовавшему тогда [неразб.] праву, а не вывозу и <term>конфискации</term>. [П]о этому мнению т. <persName ref="#person_002">Бродский</persName> со мной <pb n="30"/> [н]е согласился. Окончательную редакцию статьи [бы]ло решено составить по представлению заключений от заинтересованных учреждений.</p>
+				<p>[О]стальные пункты проекта <term>циркуляра</term> [н]е вызвали с моей стороны никаких [в]озражений, за исключением лишь того, что [вс]е сведения должны присылаться в <orgName>Главархив</orgName>, который, с своей стороны, передаст [по]следние в распоряжение "<orgName>Управления по [де]лам эвакуированного из Польши имущества и Архивов</orgName>", а также добавления в статье 4 раздела [неразб.] словами "в золотой валюте" после [с]лова "оценка".</p>
+				<closer>
+					<dateline>
+						<date when="1921">[неразб.] дня 1921.</date>
+					</dateline>
+					<signed><persName ref="#picheta">В. Пичета</persName> [подпись].</signed>
+				</closer>
+			</div>
+		</body>
+	</text>
+	<standOff xml:id="persons">
+		<listPerson>
+			<person xml:id="person_001">
+				<persName>Адоратский</persName>
+			</person>
+			<person xml:id="person_002">
+				<persName>Бродский</persName>
+			</person>
+		</listPerson>
+	</standOff>
+</TEI>
